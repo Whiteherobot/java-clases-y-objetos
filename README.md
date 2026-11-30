@@ -43,3 +43,7 @@ La versión trabajada de estos mismos conceptos está en
 - Gabriela Rocano
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
